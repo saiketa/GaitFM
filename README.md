@@ -89,6 +89,8 @@ For convenience:
 export GAITFM_CKPT=./ckpt/gaitfm_pretrain_JointFM_ClinicalGait_FoG_mPower_WearGaitPD_COMPWALK_GSTRIDE_MobiliseD_MAETiny_GaitFMPretrain_sl250_mc6_mr0.75_0/checkpoint.pth
 ```
 
+You can download the pretrained weights here: [GaitFM Tiny pretrained checkpoint](https://github.com/saiketa/GaitFM/releases/download/gaitfm-tiny-lvm-sp-e5/gaitfm_tiny_lvm_sp_e5.pth).
+
 ## Fine-tuning GaitFM on Downstream Tasks
 
 List all available launchers:
@@ -142,3 +144,14 @@ python3 gaitfm.py run regression/GaitPrintReferenceRegression_GaitFMPatchResNet 
 ```
 
 See [TASKS.md](TASKS.md) for the complete dataset-endpoint inventory.
+
+## Citation
+
+```bibtex
+@article{cai2026gaitfm,
+  title={GaitFM: A Cross-Modal Foundation Model for Wearable Gait Assessment},
+  author={Cai, Yize and Hong, Zhiqing},
+  journal={arXiv preprint arXiv:2611.01684},
+  year={2026}
+}
+```
