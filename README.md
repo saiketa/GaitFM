@@ -1,5 +1,9 @@
 # GaitFM: A Cross-Modal Foundation Model for Wearable Sensor-Based Gait Assessment in Healthcare
 
+[![arXiv: 2611.01684](https://img.shields.io/badge/arXiv-2611.01684-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.01684)
+[![Hugging Face Demo](https://img.shields.io/badge/Hugging%20Face-Demo-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/OnKIKU/gaitfm-fogcontest-demo)
+[![Download checkpoint](https://img.shields.io/badge/Checkpoint-Download-007ACC?logo=pytorch&logoColor=white)](https://github.com/saiketa/GaitFM/releases/download/gaitfm-tiny-lvm-sp-e5/gaitfm_tiny_lvm_sp_e5.pth)
+
 GaitFM is a cross-modal foundation model for wearable sensor-based gait assessment in clinical and free-living settings. It is built on a Transformer-based masked autoencoder (MAE). To mitigate the limited scale of gait-specific inertial measurement unit (IMU) data, GaitFM transfers knowledge across modalities by initializing from a model pretrained on large-scale natural images and then continuing pretraining on a curated gait IMU corpus collected from approximately 4,000 participants.
 
 This repository provides sensor pretraining, downstream fine-tuning, preprocessing utilities, and experiment launchers for three clinical application domains:
